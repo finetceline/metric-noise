@@ -1,0 +1,15 @@
+# Outputs d'expériences et gros fichiers
+*.csv
+*.log
+*.png
+*.pdf
+*.json
+*.npy
+*.pkl
+*.ckpt
+*.zip
+
+# Dossiers de données / gros trucs
+NBA/
+data/
+__pycache__/
